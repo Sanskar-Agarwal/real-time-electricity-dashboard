@@ -1,0 +1,365 @@
+,station_name,accreditation_code,state,postcode,capacity_mw,fuel_source,accreditation_start_date,approval_date,committed_date,status,latitude,longitude
+0,"Laura Johnson Home, Townview",SRPXQLE8,QLD,4825.0,0.2265,Solar,15/10/2024,13/01/2025,,accredited,-20.7342326,139.5034863
+1,Leppington,SRPYNS39,NSW,2179.0,0.732,Solar,22/11/2024,13/01/2025,,accredited,,
+2,Quakers Hillside Care Community,SRPYNS58,NSW,2763.0,0.1996,Solar,19/12/2024,13/01/2025,,accredited,-33.719511,150.891607
+3,Rest Nominees,SRPXVCN4,VIC,3008.0,0.1188,Solar,20/09/2024,13/01/2025,,accredited,,
+4,Retail First Mt Ommaney,SRPXQLF9,QLD,4074.0,1.0004,Solar,29/10/2024,13/01/2025,,accredited,-27.5498398,152.9396088
+5,Woolworths HCFDC Heathwood,SRPXQLG3,QLD,4110.0,1.6721,Solar,12/12/2024,13/01/2025,,accredited,-27.6459167,152.9889469
+6,Woolworths Kings Meadow 7210,SRPVTA25,TAS,7249.0,0.2926,Solar,18/11/2024,13/01/2025,,accredited,-41.464775,147.1601562
+7,CLAYTON CHURCH HOMES INC,SRPVSAY5,SA,5113.0,0.1965,Solar,11/12/2024,17/01/2025,,accredited,,
+8,Dalwood Children's Home,SRPYNS57,NSW,2092.0,0.2465,Solar,19/12/2024,17/01/2025,,accredited,-33.7920811,151.2405504
+9,Haighs Proprietary Limited,SRPVSAY1,SA,5106.0,0.6265,Solar,27/12/2024,17/01/2025,,accredited,,
+10,Lindt & Sprungli (Australia) Pty Ltd,SRPYNS56,NSW,2765.0,1.0179,Solar,17/12/2024,17/01/2025,,accredited,-33.7180467,150.8398973
+11,Midfield Trading Solar W SGU,SRPVSAX9,SA,5010.0,0.6443,Solar,25/11/2024,17/01/2025,,accredited,,
+12,Wilandra Farms Clydebank,SRPXVCG8,VIC,3851.0,0.155,Solar,20/12/2024,17/01/2025,,accredited,-38.0413887,147.1644309
+13,Balickera WPS,SRPYNS13,NSW,2324.0,3.1158,Solar,5/11/2024,20/01/2025,,accredited,-32.6627408,151.7949253
+14,The Creeks Pipeline Company Ltd,SRPVSAX0,SA,5259.0,2.808,Solar,1/12/2024,20/01/2025,,accredited,,
+15,Lai Industries,SRPVSAX2,SA,5010.0,0.5445,Solar,16/10/2024,23/01/2025,,accredited,-34.8741899,138.5656277
+16,CLAYTON CHURCH HOMES INC,SRPVSAY6,SA,5082.0,0.198,Solar,11/12/2024,28/01/2025,,accredited,-34.8852572,138.6026189
+17,Kerang Solar Plant,SRPXVCP2,VIC,3579.0,37.2874,Solar,21/01/2025,28/01/2025,,accredited,-35.773884,143.9367801
+18,Red Valley Farms,SRPVQLO6,QLD,4871.0,0.3801,Solar,11/11/2024,28/01/2025,,accredited,-15.8501908,144.8558809
+19,Region Group Warnbro Central,SRPVWAH2,WA,6169.0,0.5736,Solar,21/11/2024,28/01/2025,,accredited,-32.346647,115.7629996
+20,Southern Steel,SRPXVCP4,VIC,3175.0,0.2,Solar,19/12/2024,28/01/2025,,accredited,,
+21,Southern Steel,SRPVSAY9,SA,5095.0,0.2498,Solar,19/12/2024,28/01/2025,,accredited,,
+22,CLAYTON CHURCH HOMES INC,SRPVSAY7,SA,5072.0,0.2001,Solar,11/12/2024,31/01/2025,,accredited,,
+23,AU186 Oakdale West 5B,SRPYNS53,NSW,2178.0,0.15,Solar,16/12/2024,4/02/2025,,accredited,,
+24,Carosue,SRPVWAN2,WA,6440.0,8.464,Solar,24/12/2024,10/02/2025,,accredited,-30.1535719,122.3509579
+25,Linfox Regency Park,SRPVSAY8,SA,5010.0,0.7,Solar,17/12/2024,10/02/2025,,accredited,,
+26,PWR Hybrid Cataby,SRPVWAN1,WA,6507.0,9.558,Solar,8/01/2025,10/02/2025,,accredited,-30.7234141,115.5154661
+27,Blacktown Warehouse 1,SRPYNS54,NSW,2148.0,0.2,Solar,17/12/2024,11/02/2025,,accredited,-33.7559056,150.9067853
+28,Blacktown Warehouse 2,SRPYNS55,NSW,2148.0,0.2,Solar,17/12/2024,11/02/2025,,accredited,-33.7559056,150.9067853
+29,HCS,SRPVQLQ4,QLD,4014.0,0.438,Solar,14/11/2024,11/02/2025,,accredited,,
+30,Intertek Townsville,SRPXQLF1,QLD,4818.0,0.182,Solar,18/10/2024,11/02/2025,,accredited,-19.2509027,146.7366117
+31,ISLHD,SRPYNS65,NSW,2516.0,0.281,Solar,13/01/2025,11/02/2025,,accredited,,
+32,Region Group Treendale,SRPVWAN3,WA,6233.0,0.34,Solar,28/01/2025,11/02/2025,,accredited,,
+33,Woolworths DC Moorebank RDC 7950,SRPYNS52,NSW,2170.0,2.02,Solar,12/12/2024,11/02/2025,,accredited,-33.9332557,150.9493408
+34,Bunnings Padstow,SRPYNS34,NSW,2211.0,0.28,Solar,15/11/2024,19/02/2025,,accredited,-33.942003,151.035989
+35,Five Star Seafoods,SRPVSAX1,SA,5291.0,0.189,Solar,14/10/2024,19/02/2025,,accredited,-38.0521039,140.701515
+36,Morgan Sawmill,SRPVSAW5,SA,5491.0,0.199,Solar,13/08/2024,19/02/2025,,accredited,-33.2023795,138.5729226
+37,Northpoint Shopping Centre,SRPXQLG4,QLD,4350.0,0.298,Solar,16/12/2024,19/02/2025,,accredited,-27.5409914,151.9534338
+38,Ormeau,SRPXQLH2,QLD,4208.0,0.659,Solar,22/01/2025,19/02/2025,,accredited,,
+39,Symbion,SRPYNS67,NSW,2178.0,1.751,Solar,31/01/2025,19/02/2025,,accredited,,
+40,AFS Cadell Balranald,SRPYNS44,NSW,2715.0,4.827,Solar,2/12/2024,21/02/2025,,accredited,,
+41,AU544 Interlink Estate,SRPYNS62,NSW,2759.0,0.54,Solar,29/12/2024,21/02/2025,,accredited,-33.82405,150.7824876
+42,BAE Williamtown,SRPYNS77,NSW,2318.0,0.416,Solar,17/02/2025,21/02/2025,,accredited,,
+43,Bunnings Greenacre,SRPYNS33,NSW,2190.0,0.2,Solar,15/11/2024,21/02/2025,,accredited,-33.90131909999999,151.0664275
+44,Caloundra NMI 31173199012,SRPXQLG7,QLD,4551.0,0.228,Solar,7/01/2025,21/02/2025,,accredited,,
+45,HMC Capital Marsden Park,SRPYNS68,NSW,2765.0,0.24,Solar,4/02/2025,21/02/2025,,accredited,,
+46,HMC Glenmore Park Shopping Centre,SRPYNS69,NSW,2745.0,0.5,Solar,6/02/2025,21/02/2025,,accredited,-33.7871437,150.6690296
+47,Lambert Estate Wines Pty Ltd,SRPVSAY3,SA,5353.0,0.223,Solar,3/12/2024,21/02/2025,,accredited,-34.5140317,139.0357497
+48,Martin Brower Dandenong,SRPXVCI1,VIC,3175.0,0.625,Solar,20/12/2024,21/02/2025,,accredited,-38.054339,145.2323055
+49,Mt Annan Christian College,SRPYNS50,NSW,2567.0,0.22,Solar,5/12/2024,21/02/2025,,accredited,-34.0487382,150.776009
+50,Scalabrini Chipping Norton,SRPYNS76,NSW,2170.0,0.335,Solar,17/02/2025,21/02/2025,,accredited,-33.9222641,150.9515568
+51,Woolworths Darra 2695,SRPXQLH1,QLD,4076.0,0.25,Solar,20/01/2025,21/02/2025,,accredited,-27.5592326,152.9506578
+52,Woolworths Ingham 2723,SRPXQLH4,QLD,4850.0,0.275,Solar,4/02/2025,21/02/2025,,accredited,-18.6484782,146.1615478
+53,Woolworths Seaford 5646,SRPVSAZ1,SA,5169.0,0.275,Solar,4/02/2025,21/02/2025,,accredited,-35.1885126,138.4787372
+54,MNCLHD Coffs Harbour Health Campus,SRPYNS28,NSW,2450.0,1.323,Solar,18/11/2024,24/02/2025,,accredited,-30.3172635,153.0935308
+55,Tip Top Chullora,SRPYNS61,NSW,2190.0,2.018,Solar,20/12/2024,24/02/2025,,accredited,-33.8939895,151.0449829
+56,OZLEMFOODSWA,SRPXQLC4,QLD,4207.0,0.443,Solar,12/07/2024,5/03/2025,,accredited,-27.7672146,153.2187862
+57,Somerville Gardens Care Community,SRPXVCP3,VIC,3912.0,0.24,Solar,16/12/2024,6/03/2025,,accredited,-38.224962,145.1669677
+58,Big W Mildura 560,SRPXVCK5,VIC,3500.0,0.2,Solar,25/02/2025,7/03/2025,,accredited,-34.2084827,142.1421312
+59,Bunnings Maitland,SRPYNS73,NSW,2320.0,0.24,Solar,14/02/2025,7/03/2025,,accredited,-32.725282,151.54119
+60,Clean Peak Energy,SRPYNS41,NSW,2580.0,0.288,Solar,17/12/2024,7/03/2025,,accredited,,
+61,Covenant Christian School,SRPYNS71,NSW,2085.0,0.181,Solar,11/02/2025,7/03/2025,,accredited,-33.7141672,151.21495
+62,EWH Food Services Kingsgrove,SRPYNS70,NSW,2208.0,0.325,Solar,11/02/2025,7/03/2025,,accredited,-33.9442427,151.0928355
+63,Frasers Woolworths Liquor Warehouse,SRPXQLH7,QLD,4207.0,0.501,Solar,14/02/2025,7/03/2025,,accredited,,
+64,"Scalabrini ""The Village"" Drummoyne",SRPYNS75,NSW,2047.0,0.235,Solar,17/02/2025,7/03/2025,,accredited,-33.8577333,151.1472041
+65,Woolworths Katoomba 1787,SRPXNSX6,NSW,2780.0,0.275,Solar,19/02/2025,7/03/2025,,accredited,-33.7162053,150.3098741
+66,Agile Energy,SRPXQLE1,QLD,4208.0,0.2,Solar,1/03/2025,17/03/2025,,accredited,,
+67,Aussie Pride Produce,SRPXVCP0,VIC,3634.0,0.148,Solar,28/10/2024,17/03/2025,,accredited,-36.2712003,145.432345
+68,Campari,SRPXVCO5,VIC,3026.0,0.65,Solar,3/10/2024,17/03/2025,,accredited,,
+69,Chep Pallets,SRPVSAW7,SA,5110.0,0.252,Solar,13/09/2024,17/03/2025,,accredited,,
+70,"Heidke St, Avoca",SRPXQLF6,QLD,4670.0,0.198,Solar,30/10/2024,17/03/2025,,accredited,,
+71,HNELHD Tamworth,SRPYNS82,NSW,2340.0,1.063,Solar,26/02/2025,17/03/2025,,accredited,,
+72,ISLHD Shoalhaven Hospital,SRPYNS79,NSW,2541.0,0.5,Solar,17/02/2025,17/03/2025,,accredited,-34.8683428,150.5954369
+73,Kingspan Insulated Panels Pty Limited,SRPYNS60,NSW,2760.0,0.16,Solar,20/12/2024,17/03/2025,,accredited,-33.7416796,150.7676107
+74,Ornatas Tasmanian Lobster Hatchery,SRPXQLE5,QLD,4816.0,0.158,Solar,30/09/2024,17/03/2025,,accredited,,
+75,Goyder South Wind Farm 1B,WD00SA24,SA,5417.0,195.693,Wind,11/11/2024,27/03/2025,,accredited,-33.68236750000001,138.9379922
+76,Agile Energy,SRPYNS08,NSW,2250.0,0.348,Solar,1/10/2024,31/03/2025,,accredited,,
+77,ATCO Gas Australia Jandakot Microgrid,SRPVWAL0,WA,6164.0,0.301,Solar,12/03/2021,31/03/2025,,accredited,-32.1144409,115.8585662
+78,Caloundra NMI 3117361486,SRPXQLH8,QLD,4551.0,0.348,Solar,3/03/2025,31/03/2025,,accredited,,
+79,City of Stirling (Administration Centre),SRPVWAM6,WA,6021.0,0.47,Solar,4/12/2024,31/03/2025,,accredited,-31.8897435,115.80908
+80,Concord Hospital,SRPVNSY6,NSW,2138.0,0.314,Solar,4/11/2024,31/03/2025,,accredited,,
+81,CQFMS,SRPXQLG1,QLD,4740.0,0.307,Solar,29/11/2024,31/03/2025,,accredited,-21.1772683,149.1572655
+82,Mirvac Switchyards Building 2,SRPYNS84,NSW,2144.0,0.2,Solar,5/03/2025,31/03/2025,,accredited,,
+83,Seaford Central,SRPVSAW3,SA,5169.0,0.465,Solar,5/02/2025,31/03/2025,,accredited,-35.1892961,138.4791679
+84,Stockland Rockhampton Shopping Centre,SRPXQLG6,QLD,4701.0,2.673,Solar,16/01/2025,31/03/2025,,accredited,-23.3544543,150.5224655
+85,The Good Shepherd Home,SRPXQLE0,QLD,4814.0,0.314,Solar,27/02/2025,31/03/2025,,accredited,-19.3097799,146.763141
+86,Waverley Valley Care Community,SRPXVCI5,VIC,3150.0,0.15,Solar,19/02/2025,31/03/2025,,accredited,-37.869459,145.1589778
+87,B&J Greenacre,SRPYNS81,NSW,2190.0,0.4,Solar,28/02/2025,1/04/2025,,accredited,-33.9041635,151.072249
+88,Bunnings Eastgardens,SRPYNS32,NSW,2036.0,0.34,Solar,15/11/2024,1/04/2025,,accredited,-33.9491679,151.2247949
+89,CH3059 Midwest Logistics Hub (INGH1),SRPXVCQ1,VIC,3029.0,1.0,Solar,11/03/2025,1/04/2025,,accredited,-37.822881,144.7534421
+90,"Macaulay Rd, Kensington",SRPXVCK3,VIC,3031.0,0.198,Solar,5/03/2025,1/04/2025,,accredited,-37.7947678,144.9342535
+91,MF Logistics Bvd,SRPVWAN0,WA,6107.0,0.781,Solar,12/12/2024,1/04/2025,,accredited,,
+92,Mirvac Switchyards Building 6,SRPYNS37,NSW,2144.0,0.2,Solar,25/02/2025,1/04/2025,,accredited,,
+93,Oxley Grove Care Community,SRPXQL34,QLD,4077.0,0.278,Solar,19/02/2025,2/04/2025,,accredited,-27.5782642,152.983536
+94,Stubbo,SRPXNSW7,NSW,2852.0,520.393,Solar,20/12/2024,2/04/2025,,accredited,-32.2625401,149.589068
+95,123 Sippy Downs,SRPXQLB7,QLD,4556.0,0.2,Solar,28/02/2025,9/04/2025,,accredited,-26.713647,153.0617588
+96,Agile Energy,SRPXQLH5,QLD,4220.0,0.152,Solar,28/01/2025,9/04/2025,,accredited,,
+97,Baked Provisions Sydney,SRPYNS72,NSW,2170.0,0.2,Solar,14/02/2025,9/04/2025,,accredited,-33.9365718,150.8856378
+98,Chadstone Freshfood,SRPXVCQ3,VIC,3145.0,0.733,Solar,27/03/2025,9/04/2025,,accredited,,
+99,Mcdonald College,SRPYNS86,NSW,2137.0,0.253,Solar,20/03/2025,9/04/2025,,accredited,-33.8584442,151.0866883
+100,Moe Newborough,SRPXVCI2,VIC,3825.0,0.189,Solar,29/01/2025,9/04/2025,,accredited,,
+101,Nepean Hospital,SRPYNS83,NSW,2747.0,0.52,Solar,14/03/2025,9/04/2025,,accredited,-33.7592973,150.7137103
+102,PFI Darra,SRPXQLH0,QLD,4076.0,0.246,Solar,16/01/2025,9/04/2025,,accredited,-27.5757932,152.9560492
+103,REMONDIS,SRPYNS64,NSW,2322.0,0.551,Solar,11/01/2025,9/04/2025,,accredited,,
+104,Story Fresh Produce,SRPXQLI3,QLD,4358.0,0.201,Solar,24/03/2025,9/04/2025,,accredited,-27.7134338,151.8781146
+105,TIP TOP Carrara,SRPXQLI2,QLD,4211.0,0.221,Solar,26/03/2025,9/04/2025,,accredited,-28.0354868,153.3564211
+106,Truganina,SRPXVCP7,VIC,3029.0,0.293,Solar,26/02/2025,9/04/2025,,accredited,,
+107,UPS SCS Australia,SRPYNS59,NSW,2175.0,0.4,Solar,20/12/2024,9/04/2025,,accredited,,
+108,Petstock DC Avalon,SRPXVCJ7,VIC,3212.0,0.4,Solar,19/02/2025,10/04/2025,,accredited,-38.0190235,144.4834572
+109,REMONDIS,SRPVSAZ0,SA,5013.0,0.397,Solar,11/01/2025,10/04/2025,,accredited,,
+110,BAE Systems Edinburgh Parks,SRPVSAZ7,SA,5111.0,0.162,Solar,2/04/2025,11/04/2025,,accredited,,
+111,Latrobe Leisure Morwell,SRPXVCQ2,VIC,3840.0,0.214,Solar,24/03/2025,14/04/2025,,accredited,-38.2332555,146.4051695
+112,Acacia Ridge,SRPXQLB1,QLD,4110.0,0.444,Solar,20/02/2025,15/04/2025,,accredited,,
+113,GPE_LYKA WELLNESS,SRPXVCQ5,VIC,3175.0,0.499,Solar,2/04/2025,15/04/2025,,accredited,,
+114,Greenlink 7,SRPXVCP8,VIC,3977.0,0.42,Solar,28/02/2025,15/04/2025,,accredited,-38.0915685,145.240645
+115,IBIS Care,SRPYNS88,NSW,2223.0,0.323,Solar,23/03/2025,15/04/2025,,accredited,,
+116,Agile Energy,SRPYNS66,NSW,2015.0,0.361,Solar,28/01/2025,17/04/2025,,accredited,,
+117,Cairns Colonial Club,SRPXQLG8,QLD,4870.0,0.208,Solar,10/02/2025,17/04/2025,,accredited,-16.9115466,145.7480236
+118,CALABRIA FAMILY WINES PTY LTD,SRPYNS93,NSW,2680.0,1.032,Solar,2/04/2025,17/04/2025,,accredited,-34.2769501,146.0286805
+119,Pikes Wines Pty Ltd,SRPVSAZ4,SA,5453.0,0.2,Solar,1/04/2025,17/04/2025,,accredited,-33.8873634,138.674942
+120,Region Group Currambine,SRPVWAN4,WA,6028.0,1.48,Solar,29/01/2025,17/04/2025,,accredited,,
+121,Cubbie,SRPXQLH3,QLD,4486.0,3.44,Solar,29/01/2025,22/04/2025,,accredited,-28.5858996,148.2259988
+122,DHL Skyline,SRPXNSU4,NSW,2171.0,1.0,Solar,25/02/2025,22/04/2025,,accredited,-33.9484786,150.8335723
+123,Hendys Road Numurkah,SRPXVCP5,VIC,3636.0,6.162,Solar,4/02/2025,22/04/2025,,accredited,,
+124,Woolworths Golden Grove (The Stables) 5632,SRPVSAZ5,SA,5125.0,0.2,Solar,27/03/2025,22/04/2025,,accredited,-34.7895517,138.6942223
+125,Gregory Hills Hotel,SRPYNSA0,NSW,2557.0,0.2,Solar,15/04/2025,23/04/2025,,accredited,-34.0226114,150.7657428
+126,Moyhall,SRPVSAZ2,SA,5271.0,8.203,Solar,5/03/2025,24/04/2025,,accredited,,
+127,AU371,SRPXQLI8,QLD,4178.0,0.291,Solar,3/04/2025,2/05/2025,,accredited,,
+128,Kerarbury Station Almond Orchard,SRPYNS90,NSW,2706.0,6.004,Solar,27/03/2025,2/05/2025,,accredited,-34.612632,145.8334814
+129,Steel Building Systems,SRPVSAZ3,SA,5113.0,0.2,Solar,24/03/2025,2/05/2025,,accredited,,
+130,Temperzone,SRPYNS97,NSW,2148.0,0.36,Solar,10/04/2025,2/05/2025,,accredited,-33.7530051,150.9035105
+131,Cowboys HQ,SRPXQLG9,QLD,4810.0,0.264,Solar,17/01/2025,14/05/2025,,accredited,-19.259016,146.8170013
+132,DUX MANUFACTURING LIMITED,SRPYNS99,NSW,2577.0,0.4,Solar,11/04/2025,14/05/2025,,accredited,-34.524662,150.3752746
+133,GPT Highpoint DJ,SRPXVCH9,VIC,3032.0,0.47,Solar,5/12/2024,14/05/2025,,accredited,,
+134,Mercy Place Cairns,SRPXQLJ2,QLD,4870.0,0.279,Solar,30/04/2025,14/05/2025,,accredited,-16.929982,145.7492566
+135,Mirani Water Recycling Facility,SRPXQLE4,QLD,4754.0,0.17,Solar,29/11/2024,14/05/2025,,accredited,-21.1622104,148.8848114
+136,OPAL Bankstown Terrace Care Community,SRPYNSA3,NSW,2200.0,0.239,Solar,23/04/2025,14/05/2025,,accredited,-33.9329353,151.02629
+137,OPAL Berkeley Care Community,SRPYNSA4,NSW,2261.0,0.169,Solar,23/04/2025,14/05/2025,,accredited,-33.337959,151.433544
+138,UCS Pakenham,SRPXVCQ4,VIC,3810.0,0.177,Solar,2/04/2025,14/05/2025,,accredited,-38.09471449999999,145.4707988
+139,Armadale Shopping Centre 576kW,SRPVWAN6,WA,6112.0,0.576,Solar,14/04/2025,15/05/2025,,accredited,-32.1536111,116.0155556
+140,Armadale Shopping Centre 700kW,SRPVWAN7,WA,6112.0,0.704,Solar,14/04/2025,15/05/2025,,accredited,-32.1536111,116.0155556
+141,AU876 Rosehill Industrial Estate,SRPYNS74,NSW,2142.0,0.764,Solar,14/02/2025,15/05/2025,,accredited,-33.8280454,151.0293633
+142,Mayfield Aged Care,SRPYNSA6,NSW,2304.0,0.192,Solar,28/04/2025,15/05/2025,,accredited,-32.8950287,151.7406396
+143,Westrac Tomago,SRPYNS95,NSW,2322.0,1.663,Solar,8/04/2025,15/05/2025,,accredited,-32.8216733,151.753303
+144,Wollar Solar Farm,SRPYNS63,NSW,2850.0,346.248,Solar,17/01/2025,15/05/2025,,accredited,,
+145,NEUMANN STEEL 1,SRPXQLI9,QLD,4223.0,1.517,Solar,22/04/2025,20/05/2025,,accredited,-28.1480302,153.4690662
+146,St Gregory's College Hall,SRPYNSA8,NSW,2557.0,0.199,Solar,2/05/2025,20/05/2025,,accredited,-34.0396755,150.7871124
+147,St Marys Sewage Treatment,BEBGNS39,NSW,2760.0,1.7,Sewage Gas and Biomass-Based Components of Sewage,9/01/2025,20/05/2025,,accredited,-33.7353677,150.7699643
+148,Wentworthville Leagues Club Ltd,SRPYNSA7,NSW,2145.0,0.23,Solar,2/05/2025,20/05/2025,,accredited,-33.812475,150.96277
+149,Wentworthville Leagues Club Ltd System 2,SRPYNSB1,NSW,2145.0,0.23,Solar,5/05/2025,20/05/2025,,accredited,-33.812475,150.96277
+150,Westpork (Moora),BEBGWA14,WA,6507.0,0.63,Agricultural Waste,10/12/2024,21/05/2025,,accredited,,
+151,Across The Waves Sports Club Bundaberg,SRPXQLJ0,QLD,4670.0,0.45,Solar,30/04/2025,22/05/2025,,accredited,-24.890253,152.3469848
+152,HomeCo Toowoomba,SRPXQLJ3,QLD,4350.0,0.14,Solar,1/05/2025,22/05/2025,,accredited,-27.5979538,151.9504709
+153,HomeCo Upper Coomera,SRPXQLJ5,QLD,4209.0,0.23,Solar,14/05/2025,22/05/2025,,accredited,-27.8508866,153.2985409
+154,PLASTIC SOLUTIONS,SRPXVCR1,VIC,3179.0,0.359,Solar,22/04/2025,26/05/2025,,accredited,,
+155,Clarke Creek Wind Farm,WD00QL09,QLD,4705.0,450.0,Wind,7/01/2025,28/05/2025,,accredited,-22.8504461,149.4532524
+156,Big Dog Pet Foods,SRPXQLJ1,QLD,4504.0,0.662,Solar,30/04/2025,29/05/2025,,accredited,-27.1955182,152.9994427
+157,Doomadgee Solar Farm Stage 2,SRPXQLI4,QLD,4830.0,0.304,Solar,17/03/2025,29/05/2025,,accredited,-17.9365583,138.8227815
+158,MOKOAN SOLAR FARM,SRPXVCP6,VIC,3673.0,57.803,Solar,25/02/2025,29/05/2025,,accredited,-36.4875195,146.1226338
+159,Plainland,SRPXQLJ7,QLD,4341.0,0.428,Solar,8/05/2025,29/05/2025,,accredited,,
+160,Homeco Tingalpa,SRPXQLJ6,QLD,4173.0,0.204,Solar,14/05/2025,30/05/2025,,accredited,-27.4772349,153.1397085
+161,Palmerston Golf & Country Club,SRPVNT81,NT,830.0,0.2,Solar,21/03/2025,30/05/2025,,accredited,-12.4803879,130.9758522
+162,Tip Top Dry Creek,SRPVSAZ6,SA,5094.0,0.918,Solar,10/04/2025,30/05/2025,,accredited,-34.8408219,138.5915066
+163,Woolworths Kingston 7003,SRPXSA02,TAS,7050.0,0.338,Solar,26/05/2025,3/06/2025,,accredited,,
+164,Americold Hemmant 2,SRPXQLK0,QLD,4174.0,0.311,Solar,22/05/2025,10/06/2025,,accredited,-27.4435792,153.1277439
+165,Brisbane Lions,SRPXQLI5,QLD,4300.0,0.799,Solar,14/04/2025,10/06/2025,,accredited,-27.6715891,152.9041632
+166,Cairns Aquarium,SRPXQLK1,QLD,4870.0,0.4,Solar,26/05/2025,10/06/2025,,accredited,-16.9182592,145.7737852
+167,Clean Peak Energy,SRPYNSB3,NSW,2830.0,0.37,Solar,19/05/2025,10/06/2025,,accredited,,
+168,CSIRO,SRPVAC44,ACT,2620.0,1.269,Solar,20/08/2024,10/06/2025,,accredited,,
+169,HomeCo Keysborough,SRPXVCR4,VIC,3173.0,0.152,Solar,14/05/2025,10/06/2025,,accredited,-37.99228340000001,145.1467055
+170,STM Smeaton Grange,SRPYNS89,NSW,2567.0,0.233,Solar,26/03/2025,10/06/2025,,accredited,-34.0321106,150.7522053
+171,The Big Banana Coffs Harbour,SRPYNSA9,NSW,2450.0,0.127,Solar,2/05/2025,10/06/2025,,accredited,-30.2748938,153.1337285
+172,Uniting Farmborough,SRPYNSC1,NSW,2526.0,0.15,Solar,26/05/2025,10/06/2025,,accredited,-34.4563713,150.8296356
+173,Synnex Australia,SRPYNSB2,NSW,2141.0,0.474,Solar,24/04/2025,19/06/2025,,accredited,-33.8559806,151.0615986
+174,Associated Grains Dalby,SRPXQLI6,QLD,4405.0,0.348,Solar,31/03/2025,25/06/2025,,accredited,-27.2097666,151.2906836
+175,Clean Peak Energy,SRPYNSA1,NSW,2731.0,7.528,Solar,15/04/2025,25/06/2025,,accredited,,
+176,Kootingal Solar Farm,SRPYNSA5,NSW,2352.0,6.048,Solar,28/04/2025,25/06/2025,,accredited,,
+177,IBIS,SRPXQLI0,QLD,4876.0,0.151,Solar,28/04/2025,26/06/2025,,accredited,,
+178,Puopolo Smallgoods,SRPXVCR0,VIC,3026.0,0.309,Solar,16/04/2025,26/06/2025,,accredited,-37.8252276,144.7866402
+179,Alsco Salisbury,SRPXQLK5,QLD,4107.0,0.3,Solar,11/06/2025,27/06/2025,,accredited,-27.5480519,153.0265311
+180,Bunnings Penrith,SRPYNSC5,NSW,2750.0,0.37,Solar,28/05/2025,27/06/2025,,accredited,-33.7698099,150.6685482
+181,Cherry Lane,SRPXVCR2,VIC,3026.0,0.42,Solar,21/05/2025,27/06/2025,,accredited,-37.8282229,144.78388
+182,Coolaroo,SRPXVCR7,VIC,3048.0,0.7,Solar,26/05/2025,27/06/2025,,accredited,,
+183,"CVAS, Clarenza",SRPYNSB7,NSW,2460.0,0.194,Solar,19/05/2025,27/06/2025,,accredited,-29.717931,152.9659068
+184,DMK,SRPVWAN5,WA,6166.0,0.196,Solar,24/03/2025,27/06/2025,,accredited,,
+185,Macathur Square,SRPYNSC2,NSW,2560.0,4.542,Solar,22/05/2025,27/06/2025,,accredited,-34.0748527,150.7979477
+186,Powerhouse Museum,SRPYNSB5,NSW,2154.0,0.801,Solar,14/05/2025,27/06/2025,,accredited,,
+187,Region Group Kwinana 1,SRPVWAL5,WA,6167.0,1.191,Solar,6/03/2025,27/06/2025,,accredited,-32.2451194,115.8146377
+188,Riverwood CCP,SRPYNS98,NSW,2210.0,0.126,Solar,23/04/2025,27/06/2025,,accredited,-33.9528091,151.0520581
+189,Sydney City Toyota Waterloo,SRPYNSD2,NSW,2017.0,0.454,Solar,11/06/2025,27/06/2025,,accredited,-33.8998657,151.2108116
+190,Timberjack 10 International Square,SRPXVCQ7,VIC,3043.0,0.236,Solar,7/04/2025,27/06/2025,,accredited,,
+191,Timberjack 11 International Square,SRPXVCQ8,VIC,3043.0,0.173,Solar,7/04/2025,27/06/2025,,accredited,,
+192,Timberjack Bliss Court Derrimut,SRPXVCQ6,VIC,3026.0,0.62,Solar,7/04/2025,27/06/2025,,accredited,,
+193,Uppal Produce,SRPXVCR3,VIC,3616.0,0.15,Solar,14/05/2025,27/06/2025,,accredited,-36.4459892,145.2917087
+194,Koorelah Farms,SRPXQLH9,QLD,4805.0,0.406,Solar,3/03/2025,30/06/2025,,accredited,-19.9871737,148.2173483
+195,Woolworths Norwest Circa 1422,SRPYNSC9,NSW,2153.0,0.3,Solar,3/06/2025,30/06/2025,,accredited,-33.746369,150.952183
+196,Ashburton Aboriginal Corporation,SRPVWAN9,WA,6751.0,0.727,Solar,1/05/2025,1/07/2025,,accredited,,
+197,Bunnings Nunawading,SRPXVCS0,VIC,3131.0,0.26,Solar,17/06/2025,1/07/2025,,accredited,-37.8192782,145.1668845
+198,Eastern Creek,BEBGNS40,NSW,2766.0,4.268,Landfill Gas,22/05/2025,1/07/2025,,accredited,,
+199,Gunnedah 2A Solar Farm,SRPYNSC0,NSW,2380.0,6.048,Solar,21/05/2025,1/07/2025,,accredited,-30.9618656,150.3398437
+200,Hemmant 1+3 Lineage Logistics,SRPXQLK3,QLD,4174.0,1.518,Solar,3/06/2025,1/07/2025,,accredited,-27.4437099,153.1192178
+201,Raymond Terrace,SRPYNSD4,NSW,2324.0,0.222,Solar,12/06/2025,1/07/2025,,accredited,,
+202,Scalabrini Griffith,SRPYNSC8,NSW,2680.0,0.22,Solar,3/06/2025,1/07/2025,,accredited,-34.3007412,146.0772835
+203,Wambo Wind Farm Stage 1,WD00QL10,QLD,4410.0,252.0,Wind,11/06/2025,1/07/2025,,accredited,-26.6361785,151.2697887
+204,Woolworths Merimbula 1250,SRPYNSD3,NSW,2548.0,0.366,Solar,16/06/2025,1/07/2025,,accredited,-36.8864025,149.9094561
+205,SH LEASEHOLD PTY LTD,SRPXSA04,SA,5096.0,0.198,Solar,20/06/2025,2/07/2025,,accredited,-34.80714469999999,138.6416094
+206,GPE_DB Santasalo,SRPYNS87,NSW,2516.0,0.532,Solar,20/03/2025,3/07/2025,,accredited,-34.3368924,150.9146389
+207,Kwinana WTE,BEBMWA04,WA,6167.0,42.0,Biomass-Based Components of Municipal Solid Waste,27/03/2025,3/07/2025,,accredited,-32.2101755,115.7772423
+208,Murrumbidgee,SRPYNSB4,NSW,2716.0,7.125,Solar,16/05/2025,3/07/2025,,accredited,,
+209,PCCS,SRPYNSD5,NSW,2486.0,0.18,Solar,12/06/2025,3/07/2025,,accredited,,
+210,Region Group Kwinana 2,SRPVWAO0,WA,6167.0,1.19,Solar,6/03/2025,3/07/2025,,accredited,-32.2451194,115.8146377
+211,Bunnings Mentone,SRPXVCS6,VIC,3194.0,0.18,Solar,25/06/2025,9/07/2025,,accredited,-37.976882,145.069535
+212,Equinex SY9,SRPYNSF1,NSW,2142.0,0.49,Solar,23/06/2025,9/07/2025,,accredited,,
+213,HomeCo Braybrook,SRPXVCS4,VIC,3019.0,0.14,Solar,23/06/2025,9/07/2025,,accredited,-37.7781337,144.8509028
+214,HomeCo Bundall,SRPXQLK7,QLD,4217.0,0.33,Solar,23/06/2025,9/07/2025,,accredited,-28.0053912,153.412885
+215,Bunnings Lawnton,SRPXQLL0,QLD,4501.0,0.16,Solar,26/06/2025,10/07/2025,,accredited,-27.288078,152.9853359
+216,Omya Bajool,SRPXQLJ8,QLD,4699.0,0.546,Solar,9/05/2025,10/07/2025,,accredited,-23.8103079,150.6475683
+217,Bunnings Alexandria,SRPYNSD7,NSW,2015.0,0.456,Solar,20/06/2025,14/07/2025,,accredited,-33.9057744,151.1936904
+218,"Chisholm Rd, Auburn",SRPYNSD1,NSW,2144.0,0.207,Solar,6/06/2025,14/07/2025,,accredited,-33.8647506,151.0187085
+219,Hillwood Berries,SRPXQLK9,QLD,4670.0,0.268,Solar,16/06/2025,14/07/2025,,accredited,,
+220,Bunnings Hoppers Crossing,SRPXVCS9,VIC,3029.0,0.18,Solar,30/06/2025,17/07/2025,,accredited,-37.875053,144.7132612
+221,Energy Bay,SRPYNSC7,NSW,2179.0,0.439,Solar,29/05/2025,17/07/2025,,accredited,,
+222,GPE SURYA ENTERPRISES GOLD COAST,SRPXVCT1,VIC,3925.0,0.199,Solar,2/07/2025,17/07/2025,,accredited,,
+223,Greentech 7 Solar Farm & BESS,SRPXVCH2,VIC,3380.0,8.507,Solar,12/02/2025,17/07/2025,,accredited,,
+224,Minter Magic Packing Shed Iraak,SRPXVCR9,VIC,3494.0,0.2,Solar,27/05/2025,17/07/2025,,accredited,-34.41194249999999,142.3078713
+225,Seventh,SRPYNSF4,NSW,2147.0,0.154,Solar,30/06/2025,17/07/2025,,accredited,,
+226,Treeby Parklands Care Community,SRPVWAO4,WA,6164.0,0.23,Solar,2/07/2025,17/07/2025,,accredited,-32.1217002,115.8786468
+227,Western Port Bay Care Community,SRPXVCT0,VIC,3913.0,0.2,Solar,1/07/2025,17/07/2025,,accredited,-38.263925,145.193554
+228,Bunnings Ballarat,SRPXVCS8,VIC,3350.0,0.18,Solar,26/06/2025,18/07/2025,,accredited,-37.5515143,143.8526854
+229,Goodman AU702 Axle West,SRPYNSD9,NSW,2766.0,0.655,Solar,20/06/2025,18/07/2025,,accredited,,
+230,Pillow Talk Darra,SRPXQLK4,QLD,4076.0,0.4,Solar,10/06/2025,18/07/2025,,accredited,-27.5652617,152.962488
+231,SOC Osborne Park,SRPVWAO5,WA,6017.0,0.3,Solar,7/07/2025,18/07/2025,,accredited,-31.8954638,115.8279192
+232,Temora 1C Solar Farm,SRPYNS49,NSW,2666.0,6.121,Solar,20/03/2025,18/07/2025,,accredited,,
+233,Harvey Norman Maroochydore Homemaker,SRPXQLL6,QLD,4558.0,0.454,Solar,11/07/2025,21/07/2025,,accredited,-26.6604162,153.0839286
+234,Spreyton,SRPVTA27,TAS,7310.0,0.174,Solar,8/07/2025,21/07/2025,,accredited,,
+235,AU254 M7 BH,SRPYNSA2,NSW,2766.0,0.438,Solar,9/05/2025,23/07/2025,,accredited,,
+236,House Power North Maroochydore Homemaker,SRPXQLL2,QLD,4558.0,0.203,Solar,11/07/2025,23/07/2025,,accredited,-26.6602963,153.0837537
+237,House Power South Maroochydore Homemaker,SRPXQLL3,QLD,4558.0,0.187,Solar,11/07/2025,23/07/2025,,accredited,-26.6602963,153.0837537
+238,Culcairn Solar Farm,SRPYNS80,NSW,2660.0,439.869,Solar,26/06/2025,25/07/2025,,accredited,-35.7095923,146.9817606
+239,Domayne Maroochydore Homemaker,SRPXQLL5,QLD,4558.0,0.203,Solar,11/07/2025,25/07/2025,,accredited,-26.6602963,153.0837537
+240,GRAC,SRPXVCS2,VIC,3844.0,0.305,Solar,25/06/2025,25/07/2025,,accredited,,
+241,Greenlink 6,SRPXVCR8,VIC,3977.0,0.439,Solar,6/06/2025,25/07/2025,,accredited,-38.0915685,145.240645
+242,HomeCo Hawthorn East,SRPXVCR5,VIC,3123.0,0.2,Solar,26/05/2025,25/07/2025,,accredited,-37.8456763,145.0418097
+243,Joyce Mayne Maroochydore Homemaker,SRPXQLL4,QLD,4558.0,0.187,Solar,11/07/2025,25/07/2025,,accredited,-26.6602963,153.0837537
+244,Morgan Sawmill Dublin,SRPVSAZ9,SA,5501.0,0.705,Solar,12/05/2025,25/07/2025,,accredited,,
+245,Nhill Renewable Energy Facility,SRPXVCS5,VIC,3418.0,6.512,Solar,3/07/2025,25/07/2025,,accredited,-36.3532265,141.6335851
+246,Woolworths Eagle Vale 1091,SRPYNSF5,NSW,2558.0,0.338,Solar,8/07/2025,25/07/2025,,accredited,-34.0328407,150.8165894
+247,Greenacres Joint Venture,SRPXSA06,SA,5086.0,0.245,Solar,9/07/2025,31/07/2025,,accredited,,
+248,Moorebank,SRPYNSC3,NSW,2170.0,1.731,Solar,23/05/2025,31/07/2025,,accredited,,
+249,Redmud Green Energy 197 Pty Ltd,SRPYNSF3,NSW,2386.0,6.519,Solar,15/07/2025,31/07/2025,,accredited,,
+250,Stanhope Leisure Centre,SRPYNSE0,NSW,2768.0,0.35,Solar,25/07/2025,31/07/2025,,accredited,-33.7195019,150.9213557
+251,UA Mornington,SRPVTA26,TAS,7018.0,0.21,Solar,24/06/2025,31/07/2025,,accredited,,
+252,Harvey Norman Warragul,SRPXVCT3,VIC,3820.0,0.336,Solar,18/07/2025,1/08/2025,,accredited,-38.1673098,145.9510755
+253,Goodman AU079 Greystanes Laminex,SRPYNSD8,NSW,2145.0,0.4,Solar,20/06/2025,4/08/2025,,accredited,,
+254,DW Coomera,SRPXQLL1,QLD,4209.0,0.709,Solar,2/07/2025,5/08/2025,,accredited,,
+255,Mackay Christian College Senior Campus,SRPXQLK6,QLD,4740.0,0.29,Solar,23/06/2025,5/08/2025,,accredited,-21.1150543,149.1823579
+256,Team Medical Supplies,SRPYNSF7,NSW,2147.0,0.207,Solar,10/07/2025,5/08/2025,,accredited,,
+257,Americold Hemmant 3,SRPXQLM0,QLD,4174.0,0.524,Solar,28/07/2025,7/08/2025,,accredited,-27.4452672,153.1184769
+258,Brothers Sports Club,SRPXQLL7,QLD,4670.0,0.292,Solar,8/07/2025,7/08/2025,,accredited,-24.89116,152.3189313
+259,Dungog WTP,SRPYNS96,NSW,2420.0,0.301,Solar,8/07/2025,8/08/2025,,accredited,-32.4088506,151.7418675
+260,Wollongong WRRF,SRPYNSB9,NSW,2505.0,0.246,Solar,23/05/2025,8/08/2025,,accredited,-34.4412135,150.8972462
+261,Canally Microgrid,SRPYNSF6,NSW,2715.0,6.567,Solar,4/08/2025,14/08/2025,,accredited,,
+262,Coffs Harbour Grange Care Community,SRPYNSE4,NSW,2450.0,0.189,Solar,29/07/2025,14/08/2025,,accredited,-30.3063396,153.0924204
+263,Munno Para Foodland,SRPXSA03,SA,5114.0,1.18,Solar,18/06/2025,14/08/2025,,accredited,-34.68780539999999,138.687965
+264,Tronox,SRPYNSD6,NSW,2715.0,10.713,Solar,12/07/2025,14/08/2025,,accredited,,
+265,Elements of Byron,SRPYNSB8,NSW,2481.0,0.837,Solar,20/05/2025,19/08/2025,,accredited,-28.6258964,153.5869699
+266,FABCOT Chermside,SRPXQLL8,QLD,4032.0,0.254,Solar,14/07/2025,19/08/2025,,accredited,-27.3827804,153.0335524
+267,Altona Inlet Pump Station,SRPXVCQ9,VIC,3018.0,0.226,Solar,16/04/2025,26/08/2025,,accredited,,
+268,Bunnings Keysborough,SRPXVCS3,VIC,3173.0,0.2,Solar,24/06/2025,26/08/2025,,accredited,-37.9898832,145.1469757
+269,Ignatius Park College,SRPXQLM4,QLD,4814.0,0.29,Solar,4/08/2025,26/08/2025,,accredited,-19.3001636,146.7589341
+270,Ambassador Industrial Pty Ltd,SRPXVCT9,VIC,3803.0,0.257,Solar,25/07/2025,27/08/2025,,accredited,-38.0150051,145.2622939
+271,Dexus Dulux Dandenong,SRPXVCT4,VIC,3175.0,0.226,Solar,25/07/2025,27/08/2025,,accredited,-38.0110872,145.1974237
+272,Harbourside Townsville,SRPXQLM3,QLD,4810.0,0.779,Solar,4/08/2025,27/08/2025,,accredited,-19.2687357,146.8333456
+273,KQF Newheath Dr,SRPXQLM2,QLD,4214.0,0.536,Solar,30/07/2025,27/08/2025,,accredited,-27.9430794,153.3395408
+274,Liuzzi 25 Eton St,SRPXVCT7,VIC,3072.0,0.275,Solar,21/07/2025,27/08/2025,,accredited,-37.7461534,145.0226406
+275,Liuzzi 71 Gower St,SRPXVCT8,VIC,3072.0,0.4,Solar,21/07/2025,27/08/2025,,accredited,-37.7461534,145.0226406
+276,Mercy Community,SRPXQLM5,QLD,4014.0,0.853,Solar,4/08/2025,27/08/2025,,accredited,-27.363395,153.0930024
+277,Norther Airfield,SRPXVCP9,VIC,3045.0,11.278,Solar,1/06/2025,27/08/2025,,accredited,,
+278,Rose Farms,SRPVWAN8,WA,6220.0,0.2,Solar,4/08/2025,27/08/2025,,accredited,,
+279,Suprima Bakeries Pty Ltd,SRPYNSE3,NSW,2566.0,0.751,Solar,23/07/2025,27/08/2025,,accredited,-34.0409433,150.8397211
+280,East Rockingham Resource Recovery Facility,,WA,,29.0,Biomass,,,Dec-2019,committed,-32.250864,115.7755661
+281,Mangalore Renewable Energy Project,,VIC,,5.0,Solar,,,Sep-2021,committed,-37.8183695,144.9542682
+282,Orange Community Renewable Energy Park,,NSW,,5.0,Solar,,,Jul-2022,committed,-33.24778149999999,149.0549392
+283,Moorebank Logistics Park,,NSW,,60.0,Solar,,,Sep-2022,committed,-33.9507233,150.9231708
+284,Wangaratta Solar Farm,,VIC,,40.0,Solar,,,Jul-2023,committed,-36.3266146,146.3699862
+285,Kidston Pumped Hydro Storage Project,,QLD,,250.0,Hydro,,,Jul-2023,committed,-18.8658909,144.1595474
+286,New England Solar Farm,,NSW,,320.0,Solar,,,Jul-2023,committed,-30.6249654,151.6190761
+287,Bellevue Gold Hybrid Power Station (Wind),,WA,,24.0,Wind,,,Sep-2023,committed,-27.646838,120.5514399
+288,Glenellen solar project,,NSW,,200.0,Solar,,,Nov-2023,committed,-35.9272732,146.9091901
+289,Forest Glen Solar Farm,,NSW,,90.0,Solar,,,Dec-2023,committed,-35.9272732,146.9091901
+290,Uungula Wind Farm,,NSW,,414.0,Wind,,,Jan-2024,committed,-32.4919581,149.0942087
+291,Munna Creek Solar Farm,,QLD,,150.0,Solar,,,Jan-2024,committed,,
+292,St Ives Gold Solar Farm,,WA,,77.0,Wind,,,Mar-2024,committed,-31.2102266,121.6807769
+293,Gunsynd Solar Farm,,QLD,,94.0,Solar,,,Mar-2024,committed,-28.4024326,150.3648798
+294,Aldoga Solar Farm,,QLD,,380.0,Solar,,,Apr-2024,committed,-23.8022919,151.0583408
+295,Arnotts Huntingwood Solar Project,,NSW,,4.95,Solar,,,May-2024,committed,-33.79690739999999,150.8735036
+296,Quorn Park Solar Hybrid,,NSW,,98.0,Solar,,,Jun-2024,committed,-33.0795486,148.0901837
+297,Golden Plains Wind Farm,,VIC,,574.0,Wind,,,Jun-2024,committed,-37.9472059,143.7506694
+298,Lotus Creek Wind Farm,,QLD,,285.0,Wind,,,Aug-2024,committed,-22.3685395,149.2673149
+299,Goorambat Solar Farm,,VIC,,250.0,Solar,,,Aug-2024,committed,-36.4315628,145.9325076
+300,Hay Solar Farm,,NSW,,7.5,Solar,,,Sep-2024,committed,-34.512799,144.8664339
+301,Broadsound Solar Farm,,QLD,,376.0,Solar,,,Sep-2024,committed,-22.8145664,149.3927768
+302,Boulder Creek Wind Farm,,QLD,,228.0,Wind,,,Sep-2024,committed,,
+303,Horsham Solar Farm,,VIC,,118.8,Solar,,,Nov-2024,committed,-36.7217049,142.2491668
+304,Carwarp Energy Park,,VIC,,171.0,Solar,,,Dec-2024,committed,-34.3943523,142.1846235
+305,Goulburn River Solar Farm,,NSW,,450.0,Solar,,,Dec-2024,committed,-32.2847231,150.0712952
+306,Wambo Wind Farm Stage 2,,QLD,,254.0,Wind,,,Dec-2024,committed,-26.6361785,151.2697887
+307,Warradarge Wind Farm Stage 2,,WA,,108.0,Wind,,,Dec-2024,committed,-29.9385054,115.5336716
+308,Bungama Solar Farm (stage 3),,SA,,280.0,Solar,,,Feb-2025,committed,-33.1957664,138.0652939
+309,Fulham Solar Farm,,VIC,,80.0,Solar,,,Apr-2025,committed,-38.1212824,146.9731313
+310,Cloudbreak Solar Farm,,WA,,190.0,Solar,,,Apr-2025,committed,-22.3270529,119.3968821
+311,Port Latta Wind Farm,,TAS,,25.0,Wind,,,Apr-2025,committed,-40.7848399,144.729462
+312,Wandoan South Solar Farm (Stage 2),,QLD,,240.0,Solar,,,Apr-2025,committed,-26.2629642,149.772688
+313,Lancaster Solar Farm,,VIC,,106.0,Solar,,,Jun-2025,committed,-36.2983221,145.1396899
+314,Mulwala Solar Farm,,NSW,,31.0,Solar,,,Jun-2025,committed,-35.64421,145.5086444
+315,Barnawartha Solar Farm,,VIC,,64.0,Solar,,,,probable,,
+316,Barwon solar farm,,VIC,,250.0,Solar,,,,probable,-34.8025762,142.5444133
+317,Boddington Giga Energy,,WA,,400.0,Solar,,,,probable,,
+318,Bulli Creek Solar project Stage 1,,QLD,,775.0,Solar,,,,probable,,
+319,Bullyard Solar Farm,,QLD,,100.0,Solar,,,,probable,-24.9435258,152.020718
+320,Bungaban Wind Farm,,QLD,,1400.0,Wind,,,,probable,-26.6375429,149.8710871
+321,Byford Solar Project,,WA,,30.0,Solar,,,,probable,-20.4358767,118.5562788
+322,Campbells Forest Solar Farm,,VIC,,205.0,Solar,,,,probable,,
+323,Coppabella Wind Farm,,NSW,,284.0,Wind,,,,probable,-34.7397648,148.5073926
+324,Derby Solar Farm & Battery,,VIC,,95.0,Solar,,,,probable,-35.3444511,143.5224671
+325,Elaine Solar Farm,,VIC,,125.0,Solar,,,,probable,-37.7329368,144.0115664
+326,Eurimbula Solar Farm,,QLD,,696.0,Solar,,,,probable,-20.4941777,147.7705054
+327,Frasers Solar Farm,,VIC,,77.0,Solar,,,,probable,-38.0827672,146.5962113
+328,Ganymirra Solar Power Station,,QLD,,150.0,Solar,,,,probable,-20.4875155,147.7447776
+329,Glanmire Solar Farm,,NSW,,60.0,Solar,,,,probable,-35.9272732,146.9091901
+330,Goyder North Wind Farm Stage 1,,SA,,300.0,Wind,,,,probable,-33.68236750000001,138.9379922
+331,Hopeland Solar Farm,,QLD,,250.0,Solar,,,,probable,-26.9277686,150.7111728
+332,Junction Rivers Wind Farm,,NSW,,585.0,Wind,,,,probable,-33.8373825,151.2093099
+333,Kalbarri Microgrid Project,,WA,,5.0,Solar,,,,probable,-27.8983075,114.1945476
+334,Kentbruck Green Power Hub,,VIC,,600.0,Wind,,,,probable,,
+335,Kiamal Solar Farm,,VIC,,150.0,Solar,,,,probable,-35.0181236,142.3029207
+336,Kidston Stage 3 Wind Project,,QLD,,258.0,Wind,,,,probable,,
+337,Lake Wells high renewable energy fraction microgrid,,WA,,4.5,Solar,,,,probable,-31.8025441,115.8516912
+338,Lake Wells high renewable energy fraction microgrid,,WA,,9.0,Wind,,,,probable,-31.8025441,115.8516912
+339,Lakeland Wind Farm,,QLD,,100.0,Wind,,,,probable,,
+340,Majors Creek Solar Farm,,QLD,,150.0,Solar,,,,probable,-19.608301,146.961901
+341,Manilla Community Solar,,NSW,,4.5,Solar,,,,probable,-30.6420267,151.4992823
+342,Mount Hopeful Wind Farm,,QLD,,350.0,Wind,,,,probable,,
+343,Northern Midlands Solar Farm,,TAS,,288.0,Solar,,,,probable,-41.11253749999999,146.8408281
+344,Palmer Wind Farm,,SA,,288.0,Wind,,,,probable,-33.7140884,138.1408256
+345,Planet Ark Power,,SA,,5.7,Solar,,,,probable,,
+346,Port Augusta Energy Park Stage 2,,SA,,300.0,Solar,,,,probable,-32.5565655,137.8642145
+347,Sandy Creek Solar Farm,,NSW,,700.0,Solar,,,,probable,-33.8645913,151.2084985
+348,Sapphire Solar Farm,,NSW,,200.0,Solar,,,,probable,,
+349,Silverleaf Solar Farm,,NSW,,120.0,Solar,,,,probable,-35.64421,145.5086444
+350,Smoky Creek and Guthrie's Gap Solar Farm,,QLD,,600.0,Solar,,,,probable,-20.4941777,147.7705054
+351,Snowtown North Solar Farm,,SA,,44.0,Solar,,,,probable,-33.7140884,138.1408256
+352,Spicers Creek Wind Farm,,NSW,,700.0,Wind,,,,probable,-33.8373825,151.2093099
+353,Theodore Wind Farm,,QLD,,1152.0,Wind,,,,probable,-26.6647026,151.5225494
+354,Thunderbolt Wind Farm stage 1,,NSW,,230.0,Wind,,,,probable,-30.7454926,151.2775848
+355,Upper Calliope Solar Farm,,QLD,,1300.0,Solar,,,,probable,-27.4659968,153.0306249
+356,Vales Point Solar Farm,,NSW,,62.0,Solar,,,,probable,-33.1620493,151.5407221
+357,Valley of the Winds,,NSW,,936.0,Wind,,,,probable,,
+358,Vast Solar Facility,,SA,,30.0,Solar,,,,probable,,
+359,Walgett Solar Farm,,NSW,,25.0,Solar,,,,probable,-29.56119339999999,149.8624335
+360,Waroona Solar Fam,,WA,,120.0,Solar,,,,probable,,
+361,West Mokoan Solar Farm,,VIC,,300.0,Solar,,,,probable,-36.4875195,146.1226338
+362,Winton North Solar Farm,,VIC,,100.0,Solar,,,,probable,-36.4997641,146.1142323
+363,Woolsthorpe Wind Farm,,VIC,,70.0,Wind,,,,probable,-38.1600531,142.3765783
