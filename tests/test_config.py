@@ -9,7 +9,7 @@ from nem_dashboard.config import Settings
 
 
 def make_settings(**overrides: Any) -> Settings:
-    return Settings(_env_file=None, **overrides)  # type: ignore[call-arg]
+    return Settings(_env_file=None, **overrides)
 
 
 def test_defaults_track_the_whole_nem_over_a_local_broker() -> None:

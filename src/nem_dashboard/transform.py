@@ -8,6 +8,7 @@ per-unit series is rolled up to one reading per facility and interval.
 from __future__ import annotations
 
 import logging
+import math
 from collections import defaultdict
 from collections.abc import Collection, Iterable, Iterator, Sequence
 from datetime import datetime
@@ -32,12 +33,14 @@ MARKET_METRICS = ("price", "demand")
 
 
 def _as_float(value: object) -> float | None:
-    if value is None or isinstance(value, bool):
+    """Coerce API numbers (sometimes strings) to float; anything else becomes ``None``."""
+    if isinstance(value, bool) or not isinstance(value, int | float | str):
         return None
     try:
-        return float(value)  # type: ignore[arg-type]
-    except (TypeError, ValueError):
+        number = float(value)
+    except ValueError:
         return None
+    return number if math.isfinite(number) else None
 
 
 def _parse_unit(raw: JsonDict) -> Unit | None:

@@ -60,7 +60,7 @@ class OpenElectricityClient:
         max_retries: int = 5,
         min_request_interval: float = 0.5,
         transport: httpx.BaseTransport | None = None,
-        sleep: Callable[[float], None] = time.sleep,
+        sleep: Callable[[float], object] = time.sleep,
         monotonic: Callable[[], float] = time.monotonic,
     ) -> None:
         headers = {"Accept": "application/json", "User-Agent": f"nem-dashboard/{__version__}"}
