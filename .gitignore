@@ -1,1 +1,35 @@
-Step1_2_3.ipynb
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Local configuration and secrets
+.env
+
+# Data extracts are fetched live, never committed
+data/
+*.csv
+*.csv.zip
+*.parquet
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
