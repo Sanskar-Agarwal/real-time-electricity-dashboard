@@ -64,12 +64,8 @@ real-time-electricity-data-pipeline
 ├── requirements.txt
 │   Python dependencies required to run the project
 │
-├── README.md
-│   Project overview, architecture, and usage instructions
-│
-└── docs
-    └── project_report.pdf
-        Full project report describing methodology and system design
+└── README.md
+    Project overview, architecture, and usage instructions
 ```
 
 ---
@@ -95,14 +91,6 @@ real-time-electricity-data-pipeline
 <img width="894" height="596" alt="image" src="https://github.com/user-attachments/assets/06daef92-fcb9-4e5b-88d2-92f860169cae" />
 
 
-
----
-
-## Project Report
-
-The full project report can be found here:
-
-[Project Report](docs/Project_Report.pdf)
 
 ---
 
