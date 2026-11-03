@@ -1,0 +1,38 @@
+{
+  "version": "4.5.20",
+  "success": true,
+  "data": [
+    {
+      "network_code": "NEM",
+      "metric": "power",
+      "unit": "MW",
+      "interval": "5m",
+      "date_start": "2026-11-04T00:40:00+10:00",
+      "date_end": "2026-11-04T00:45:00+10:00",
+      "groupings": [],
+      "network_timezone_offset": "+10:00",
+      "results": [
+        {"name": "power_BW01", "columns": {"unit_code": "BW01"}, "data": [["2026-11-04T00:40:00+10:00", 512.25], ["2026-11-04T00:45:00+10:00", 515.5]]},
+        {"name": "power_BW02", "columns": {"unit_code": "BW02"}, "data": [["2026-11-04T00:40:00+10:00", 480.0], ["2026-11-04T00:45:00+10:00", null]]},
+        {"name": "power_HPRG1", "columns": {"unit_code": "HPRG1"}, "data": [["2026-11-04T00:40:00+10:00", 50.0], ["2026-11-04T00:45:00+10:00", 0.0]]},
+        {"name": "power_HPRL1", "columns": {"unit_code": "HPRL1"}, "data": [["2026-11-04T00:40:00+10:00", 0.0], ["2026-11-04T00:45:00+10:00", 80.0]]},
+        {"name": "power_DAYDSF1", "columns": {}, "data": [["2026-11-04T00:40:00+10:00", 0.0], ["2026-11-04T00:45:00+10:00", 0.0]]},
+        {"name": "power_ZZZ1", "columns": {"unit_code": "ZZZ1"}, "data": [["2026-11-04T00:40:00+10:00", 99.0]]}
+      ]
+    },
+    {
+      "network_code": "NEM",
+      "metric": "emissions",
+      "unit": "t",
+      "interval": "5m",
+      "date_start": "2026-11-04T00:40:00+10:00",
+      "date_end": "2026-11-04T00:45:00+10:00",
+      "groupings": [],
+      "network_timezone_offset": "+10:00",
+      "results": [
+        {"name": "emissions_BW01", "columns": {"unit_code": "BW01"}, "data": [["2026-11-04T00:40:00+10:00", 38.1], ["2026-11-04T00:45:00+10:00", 38.4]]},
+        {"name": "emissions_BW02", "columns": {"unit_code": "BW02"}, "data": [["2026-11-04T00:40:00+10:00", 35.7], ["2026-11-04T00:45:00+10:00", "bad"]]}
+      ]
+    }
+  ]
+}

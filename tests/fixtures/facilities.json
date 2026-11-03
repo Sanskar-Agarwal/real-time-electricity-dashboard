@@ -1,0 +1,68 @@
+{
+  "version": "4.5.20",
+  "success": true,
+  "data": [
+    {
+      "code": "BAYSW",
+      "name": "Bayswater",
+      "network_id": "NEM",
+      "network_region": "NSW1",
+      "description": "Black coal power station in the Hunter Valley.",
+      "location": {"lat": -32.3957, "lng": 150.9497},
+      "units": [
+        {"code": "BW01", "fueltech_id": "coal_black", "status_id": "operating", "capacity_registered": 685.0, "dispatch_type": "GENERATOR"},
+        {"code": "BW02", "fueltech_id": "coal_black", "status_id": "operating", "capacity_registered": 685.0, "dispatch_type": "GENERATOR"}
+      ]
+    },
+    {
+      "code": "HPR",
+      "name": "Hornsdale Power Reserve",
+      "network_id": "NEM",
+      "network_region": "SA1",
+      "location": {"lat": -33.0835, "lng": 138.5194},
+      "units": [
+        {"code": "HPRG1", "fueltech_id": "battery_discharging", "status_id": "operating", "capacity_registered": 150.0, "dispatch_type": "GENERATOR"},
+        {"code": "HPRL1", "fueltech_id": "battery_charging", "status_id": "operating", "capacity_registered": 120.0, "dispatch_type": "LOAD"}
+      ]
+    },
+    {
+      "code": "YALLOURN",
+      "name": "Yallourn W",
+      "network_id": "NEM",
+      "network_region": "VIC1",
+      "location": {"lat": -38.1772, "lng": 146.3445},
+      "units": [
+        {"code": "YWPS1", "fueltech_id": "coal_brown", "status_id": "retired", "capacity_registered": 360.0, "dispatch_type": "GENERATOR"},
+        {"code": "YWPS2", "fueltech_id": "coal_brown", "status_id": "operating", "capacity_registered": 360.0, "dispatch_type": "GENERATOR"}
+      ]
+    },
+    {
+      "code": "DAYDSF",
+      "name": "Daydream Solar Farm",
+      "network_id": "NEM",
+      "network_region": "QLD1",
+      "location": {"lat": -20.5361, "lng": 148.1717},
+      "units": [
+        {"code": "DAYDSF1", "fueltech_id": "solar_utility", "status_id": "operating", "capacity_registered": 150.0, "dispatch_type": "GENERATOR"}
+      ]
+    },
+    {
+      "code": "EXWF",
+      "name": "Example Wind Farm",
+      "network_id": "NEM",
+      "network_region": "TAS1",
+      "location": null,
+      "units": [
+        {"code": "EXWF1", "fueltech_id": "wind", "status_id": "operating", "capacity_registered": null, "dispatch_type": "GENERATOR"}
+      ]
+    },
+    {
+      "code": "EMPTY",
+      "name": "Facility Without Units",
+      "network_id": "NEM",
+      "network_region": "NSW1",
+      "location": {"lat": -33.0, "lng": 151.0},
+      "units": []
+    }
+  ]
+}
