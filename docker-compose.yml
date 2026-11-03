@@ -1,0 +1,54 @@
+name: nem-dashboard
+
+# Shared settings for the two services built from this repository.
+x-app: &app
+  build: .
+  image: nem-dashboard:local
+  restart: unless-stopped
+  env_file:
+    - path: .env
+      required: false
+  depends_on:
+    broker:
+      condition: service_healthy
+
+services:
+  broker:
+    image: eclipse-mosquitto:2
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:1883:1883"
+    volumes:
+      - ./deploy/mosquitto/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+      - broker-data:/mosquitto/data
+    healthcheck:
+      test: ["CMD", "mosquitto_sub", "-t", "$$SYS/broker/version", "-C", "1", "-W", "3"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  publisher:
+    <<: *app
+    command: ["nem-dashboard", "publish"]
+    environment:
+      MQTT_HOST: broker
+
+  dashboard:
+    <<: *app
+    environment:
+      MQTT_HOST: broker
+    ports:
+      - "127.0.0.1:8050:8050"
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8050/healthz', timeout=3)"
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+volumes:
+  # Persists retained messages, so a restarted dashboard has state immediately.
+  broker-data:
