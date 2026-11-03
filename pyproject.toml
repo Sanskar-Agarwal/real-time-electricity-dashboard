@@ -49,8 +49,6 @@ packages = ["src/nem_dashboard"]
 line-length = 100
 target-version = "py311"
 src = ["src", "tests"]
-# The exploratory notebooks predate the package; keep them out of lint.
-extend-exclude = ["*.ipynb"]
 
 [tool.ruff.lint]
 select = [
