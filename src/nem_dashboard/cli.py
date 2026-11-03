@@ -77,6 +77,16 @@ def run_publisher(settings: Settings) -> int:
     return 0
 
 
+def run_dashboard(settings: Settings) -> int:
+    # Imported lazily so the publisher does not pay for loading Dash and Plotly.
+    from nem_dashboard.dashboard import build_app
+
+    app = build_app(settings)
+    log.info("Dashboard on http://%s:%s", settings.dashboard_host, settings.dashboard_port)
+    app.run(host=settings.dashboard_host, port=settings.dashboard_port, debug=False)
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="nem-dashboard",
@@ -86,6 +96,9 @@ def build_parser() -> argparse.ArgumentParser:
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser(
         "publish", help="poll the OpenElectricity API and publish new intervals to MQTT"
+    )
+    commands.add_parser(
+        "serve", help="run the dashboard (development server; use gunicorn in production)"
     )
     return parser
 
@@ -100,6 +113,8 @@ def main(argv: Sequence[str] | None = None) -> int:
     configure_logging(settings.log_level, settings.log_format)
     if args.command == "publish":
         return run_publisher(settings)
+    if args.command == "serve":
+        return run_dashboard(settings)
     raise AssertionError(f"unhandled command {args.command!r}")
 
 

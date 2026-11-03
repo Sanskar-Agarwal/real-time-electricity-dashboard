@@ -25,6 +25,7 @@ _GROUP_OF_FUELTECH = {
     "battery": "battery",
     "battery_charging": "battery",
     "battery_discharging": "battery",
+    "aggregator_vpp": "battery",
     "bioenergy_biogas": "bioenergy",
     "bioenergy_biomass": "bioenergy",
 }
@@ -64,7 +65,33 @@ RENEWABLE_GROUPS = frozenset({"bioenergy", "hydro", "wind", "solar"})
 #: Fuel technologies whose units draw power from the grid rather than supply it.
 LOAD_FUELTECHS = frozenset({"battery_charging", "pumps"})
 
+#: Coarse classes used for colour on the dashboard. A bubble map stays
+#: readable for colour-blind viewers with about three hues, so colour carries
+#: the class and the specific fuel goes in hover text and the table view.
+FUEL_CLASSES: tuple[str, ...] = ("fossil", "renewable", "storage", "other")
+
+FUEL_CLASS_LABELS = MappingProxyType(
+    {"fossil": "Fossil", "renewable": "Renewable", "storage": "Storage", "other": "Other"}
+)
+
+_CLASS_OF_GROUP = {
+    "coal": "fossil",
+    "gas": "fossil",
+    "distillate": "fossil",
+    "bioenergy": "renewable",
+    "hydro": "renewable",
+    "wind": "renewable",
+    "solar": "renewable",
+    "battery": "storage",
+    "pumps": "storage",
+}
+
 
 def fuel_group(fueltech: str | None) -> str:
     """Map an OpenElectricity ``fueltech_id`` to a dashboard fuel group."""
     return _GROUP_OF_FUELTECH.get(fueltech or "", "other")
+
+
+def fuel_class(group: str) -> str:
+    """Map a fuel group to its colour class: fossil, renewable, storage or other."""
+    return _CLASS_OF_GROUP.get(group, "other")
