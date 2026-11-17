@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 # Build wheels for the app and its dependencies in a throwaway stage.
-FROM python:3.12-slim AS build
+FROM python:3.15-slim AS build
 ENV PIP_NO_CACHE_DIR=1 PIP_DISABLE_PIP_VERSION_CHECK=1
 WORKDIR /src
 COPY pyproject.toml README.md ./
@@ -9,7 +9,7 @@ COPY src ./src
 RUN pip wheel --wheel-dir /wheels ".[server]"
 
 # Runtime image: no compilers, no source tree, non-root user.
-FROM python:3.12-slim
+FROM python:3.15-slim
 ENV PYTHONUNBUFFERED=1 \
     PYTHONDONTWRITEBYTECODE=1 \
     PIP_NO_CACHE_DIR=1 \
