@@ -179,6 +179,7 @@ class MqttSubscriber(MqttConnection):
 
     def _on_message(self, client: mqtt.Client, userdata: Any, message: mqtt.MQTTMessage) -> None:
         try:
-            self._handler(message.topic, message.payload)
+            # Paho can supply a mutable bytearray; handlers receive immutable bytes.
+            self._handler(message.topic, bytes(message.payload))
         except Exception:
             log.exception("Failed to handle message on %s", message.topic)

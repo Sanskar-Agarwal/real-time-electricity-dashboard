@@ -94,6 +94,26 @@ def test_disconnects_clear_the_connected_flag() -> None:
     assert not subscriber.is_connected
 
 
+@pytest.mark.parametrize("payload", [b"{}", bytearray(b"{}"), b"", bytearray()])
+def test_subscriber_delivers_immutable_bytes(payload: bytes | bytearray) -> None:
+    received: list[tuple[str, bytes]] = []
+
+    def handler(topic: str, data: bytes) -> None:
+        received.append((topic, data))
+
+    client = fake_client()
+    subscriber = MqttSubscriber(make_settings(), handler, client=client)
+    message = MagicMock(spec=mqtt.MQTTMessage, topic="nem/v1/market/NSW1", payload=payload)
+    expected = bytes(payload)
+
+    subscriber._on_message(client, None, message)
+    if isinstance(payload, bytearray):
+        payload.extend(b"changed after delivery")
+
+    assert received == [("nem/v1/market/NSW1", expected)]
+    assert isinstance(received[0][1], bytes)
+
+
 def test_handler_errors_do_not_kill_the_network_thread(caplog: pytest.LogCaptureFixture) -> None:
     received: list[tuple[str, bytes]] = []
 
